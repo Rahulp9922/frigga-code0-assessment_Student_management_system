@@ -23,8 +23,7 @@ For a local MongoDB installation, start the MongoDB service using the method for
 - **Validation & duplicate protection** on both the form and the backend (valid email format, age between 1 and 120, and unique email enforcement with a clear error message instead of a raw crash).
 - **Feedback alerts** showing temporary success banners and clear error messages when something goes wrong.
 
-## 2. Start the backend
-Open a terminal:
+
 ---
 
 ## Technologies Used
@@ -103,6 +102,9 @@ Base URL: `http://localhost:5000/api/students`
 ---
 
 ## Setup & Installation
+
+## . Start the backend
+Open a terminal:
 
 ### Prerequisites
 - **Node.js** (LTS version recommended) and **npm**
